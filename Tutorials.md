@@ -2,6 +2,7 @@
 
 #### General
 * UW eScience Tutorials Roundup page: https://github.com/uwescience/eScience_tutorials
+* Github flavored Markdown: https://guides.github.com/features/mastering-markdown/
 
 #### NLP
 * Basic NLP in Python: https://www.datacamp.com/community/tutorials/text-analytics-beginners-nltk
