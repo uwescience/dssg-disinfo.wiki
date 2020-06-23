@@ -1,4 +1,4 @@
-June 18, 2020 
+# June 18, 2020 
 
 What is the distribution of words in each dataset? 
 
@@ -9,7 +9,7 @@ You can weigh words through their distribution position. Information Entropy.
 The goal of the readings (research paper readings) is to start a discussion about each one and to capture the discussion about what we think we learned and how it will guide our work 
 
 Action Items: 
-Vaughn – will look for an NLP tutorial from last year
+**Vaughn** – will look for an NLP tutorial from last year
 Start on the readings list:
 1.	One of the fellows should go an find a good survey article on NLP techniques 
 2.	Data Campus has basic NLP tutorials
@@ -17,11 +17,10 @@ Start on the readings list:
 4.	Start thinking about what tools we want to use to track tasks 
 5.	Download Trello to test it out 
 
-Vaughn will set up a Wiki and we can put potential NLP resources on there 
+**Vaughn** will set up a Wiki and we can put potential NLP resources on there 
 
 Two ways in which article becomes part of the dataset:
 1.	Human labeling
-
 
 Import langdetect 
 
@@ -39,22 +38,22 @@ Narratives
 
 Task to be done either individually or by person, identify 4-5 subnarraives, use 4-5 keywords 
 How many articles talk about colloidal silver? 
- r/conspiracy theories is a good place to start 
- coverage of conspiracy theories would be good 
- buzzfeed (has disinformation reports)
- Atlantic
-NYT
+*  r/conspiracy theories is a good place to start 
+*  coverage of conspiracy theories would be good 
+*  buzzfeed (has disinformation reports)
+*  Atlantic
+*  NYT
 
 Process:
-1.	Work your way through a reading list 
-2.	Keep a running informal place to keep track of references and summary of readings
-3.	Have a running annotated bib 
-a.	And keep questions in this
-b.	Find the link to the paper 
-c.	Google doc 
-d.	Divid and conquer 
+1. Work your way through a reading list 
+2. Keep a running informal place to keep track of references and summary of readings
+3. Have a running annotated bib 
+4. And keep questions in this
+5. Find the link to the paper 
+6. Google doc 
+7. Divide and conquer 
 
-Maggie
+**Maggie**
 a.	Ask her whether she could add the publication date to the dataset 
 
 Hope
@@ -72,7 +71,7 @@ There are two approaches to sentiment analysis to understand whether the content
  ANEW 
  Valentina does sentiment analysis and worked with the previous team last year (might be interesting to watch the presentation)
 
-Richa
+**Richa**
 Does anyone verify Ben’s opinion in labeling 100 articles as positive/negative. In an ideal world we would go much higher than that. It’s a limitation, but it’s a start. 
 
 Start with 100  find false positives  tweak model  repeat
@@ -82,14 +81,14 @@ Start with 100  find false positives  tweak model  repeat
 Noah:
 	Will there be a new dataset at the end of the project to be tested? Very probable. 
 
-Maya
+**Maya**
 	Can we get data on when the domain was set up? 
  We can add the date when GDI platform “ingested” the domain
 This could be public record, when the domain was established? We could potentially get an API to collect all of those dates. 
 
 Data comes from Veracity 
 
-Maggie 
+**Maggie** 
 •	The publication date can be obtained (either tomorrow or Thursday) 
 o	GDI tries to crawl with good frequency for some of the sites that field a lot of material, so those are crawled daily; less commonly crawled sites might not have an accurate published date (and the date assigned is that of a crawler) 
 o	Domain metadata model does exist, but separately from the article collection/model 
@@ -112,7 +111,7 @@ o	Important to note that not all articles will contain sub-narratives
 o	5-G narrative showed up several weeks in a row 
 o	Maggie can export a list of all of those and get that list to us 
 o	We don’t want to be wedded to sub-narrative because they always change 
-o	The training set encompasses all of the sub-narratives. You could train a specific model to look for any of the given smaller narratives. What GDI is hoping to do is generalize a bit more with the types of words used, phrases, which would help us move away from what we think is disinformation to the more abstract level. There are inherent problems in constructing dataset this way because there are articles that don’t contain subnarratives but that are disinformation (our data has that since we scrape all articles from a bad domain). If we are thinking about a very basic type of model where we count words, that would be too simple. Looking at other features would give possibly more insight. 
+o	The training set encompasses all of the sub-narratives. You could train a specific model to look for any of the given smaller narratives. What GDI is hoping to do is generalize a bit more with the types of words used, phrases, which would help us move away from what we think is disinformation to the more abstract level. There are inherent problems in constructing dataset this way because there are articles that don’t contain sub-narratives but that are disinformation (our data has that since we scrape all articles from a bad domain). If we are thinking about a very basic type of model where we count words, that would be too simple. Looking at other features would give possibly more insight. 
 o	In GDI there are two detectors: classifiers, and key-word detectors that send to classifier. This is the top-level narrative. Sub-narrative keyword is a different thing. 
 
 Any other suggestions on what to do? 
@@ -120,7 +119,7 @@ Any other suggestions on what to do?
 Look for any differences between the two sets of data? 
 Are some longer and some shorter? 
 
-Vaughn
+**Vaughn**
  Structure some of your work for the spotlight? What did we learn? What is the scope? Initial data analysis. Describe what it is and what you’ve learned about it. Summary statistics? A bit of visualizations?
  Charter 
 
