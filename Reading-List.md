@@ -17,6 +17,9 @@ https://docs.google.com/document/d/1FlmsfYq-KR_WVNMcbauiYHEYOKEPkQgRqE2QtP2M34Y/
 * Intro to GDI and the ideas that launched our work (some of this has changed but the core ideas are the same): https://disinformationindex.org/wp-content/uploads/2019/05/GDI_Report_Screen_AW2.pdf
 * Short intro to programmatic ad buying: https://www.outbrain.com/blog/programmatic-advertising/
 * Managing bias in algorithms that regulate online content: https://link.springer.com/chapter/10.1007/978-3-319-67256-4_32
+
+Richa: This paper talks about how our bias can seep into the algorithm which classifies disinformation. They used data of 100,000 wikipedia comments which have been manually labeled as per their toxicity levels. The researchers wanted to see if the gender of the labeller makes any difference in the label that a comment receives. They found that women on average found the same comment less toxic, also men had more similar scores given to comments than women. The scores given by women were more spread out.
+
 * Brief history of dominant frameworks for thinking about regulating online content: https://misinforeview.hks.harvard.edu/article/content-governance-in-an-age-of-disinformation/
 
 ### Advanced readings:
