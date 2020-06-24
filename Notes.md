@@ -125,7 +125,7 @@ Are some longer and some shorter?
 
 Send Lucas emails 
 
-June 24, 2020
+# June 24, 2020
 
 Richa:
 	GDI reading 
@@ -163,10 +163,11 @@ Guidelines:
 
 Expectations for the Spotlight Meetings: 
 This is a time for the larger team to get connected with the immediate team and share any interesting insights/difficulties anticipates/challenges and it’s an opportunity to get feedback from everyone else. It is not a dry status report. 
-o	Take 15/20 minutes to give an overview of the project as the four fellows conceive of it; what approaches we are envisioning; talk about the data as you understand it and where it come from
-o	Once we gave the background, tell a little story of what you’ve learned. You did a little bit of preliminary data exploration – what did we encounter? (duplicates) what are some patterns? Make a couple of visuals that tell the story. Pick a story that is either interesting to the audience or you want feedback from? We are iteratively building up the pieces and the Spotlights offer an opportunity to refine things. 
-o	How to structure who Is presenting? Best practice is to have everyone talk a little. There are three spotlights that we are all going to do, so we could each just do a spotlight each. 
-o	Can do a run-through on Monday afternoon 
+* Take 15/20 minutes to give an overview of the project as the four fellows conceive of it; what approaches we are envisioning; talk about the data as you understand it and where it come from
+* Once we gave the background, tell a little story of what you’ve learned. You did a little bit of preliminary data exploration – what did we encounter? (duplicates) what are some patterns? Make a couple of visuals that tell the story. Pick a story that is either interesting to the audience or you want feedback from? We are iteratively building up the pieces and the Spotlights offer an opportunity to refine things. 
+* Structure who is presenting? Best practice is to have everyone talk a little. There are three spotlights that we are all going to do, so we could each just do a spotlight each. 
+* Run-through on Monday afternoon with Data Scientists
+* There should be an assigned note-taker who takes down questions and feedback.
 
 
 Setting up GIT 
