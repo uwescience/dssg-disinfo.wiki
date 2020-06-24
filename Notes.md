@@ -124,3 +124,62 @@ Are some longer and some shorter?
  Charter 
 
 Send Lucas emails 
+
+June 24, 2020
+
+Richa:
+	GDI reading 
+	Started exploring 
+	Same article has different urls, so there are duplicates; sometimes the domain creates a new url for the same article. This is an issue that’s been present for a while. The dataset was create before they developed that fix. So, we need to remove duplicates.
+o	Developing a reliable method for identifying and removing the duplicates would be great
+o	Otherwise, we can rely on developers to filter a new dataset 
+
+ Used drop_duplicates in pandas 
+o	The data has a lot of special characters 
+o	There are a couple of articles not in English language 
+o	Is there a reliable translator? In the sample we have 14 non-English articles 
+
+Hope: 
+
+o	Contextualizing the articles (this is in relationship to Kate Starboard’s paper of Collaborative effort behind disinformation). Tailoring of disinformation is done to target a specific demographic. Who is the audience? How can we approach the text given target audience?  
+
+Maya:
+	 working on tutorials 
+	 need more time to synthesize the articles 
+	 did a little research on deep learning/networks 
+
+Kseniya:
+	 Did some tutorials, did some readings
+
+Spotlight (Friday meeting) 
+
+Guidelines:
+
+•	We don’t want this to be merely a status report.
+•	We don’t want you to fill time for the sake of filling time. We are setting aside an hour for each team to be “in the spotlight” so that there is enough room to provide context for the discussion, but you do not need to use the entire time allotted to you if it’s not necessary. And you definitely should *not* use the entire hour to present. Shooting for 15-30 minutes of presentation and saving lots of time for discussion is ideal. 
+•	These do not need to be formal or polished presentations. Take the time needed to bring outsiders up to speed on what you’re doing, but know that this does not need to be a cohesive narrative about your entire project. 
+•	You are not obligated to create slides. But of course, feel free to use visuals to convey information, ideas, or problems.
+•	Think of this as time to tap into and/or grow the collective intelligence of the entire group. 
+
+Expectations for the Spotlight Meetings: 
+This is a time for the larger team to get connected with the immediate team and share any interesting insights/difficulties anticipates/challenges and it’s an opportunity to get feedback from everyone else. It is not a dry status report. 
+o	Take 15/20 minutes to give an overview of the project as the four fellows conceive of it; what approaches we are envisioning; talk about the data as you understand it and where it come from
+o	Once we gave the background, tell a little story of what you’ve learned. You did a little bit of preliminary data exploration – what did we encounter? (duplicates) what are some patterns? Make a couple of visuals that tell the story. Pick a story that is either interesting to the audience or you want feedback from? We are iteratively building up the pieces and the Spotlights offer an opportunity to refine things. 
+o	How to structure who Is presenting? Best practice is to have everyone talk a little. There are three spotlights that we are all going to do, so we could each just do a spotlight each. 
+o	Can do a run-through on Monday afternoon 
+
+
+Setting up GIT 
+ Create a folder for Data Exploration  folder for each person  each person can push they exploratory code 
+ anytime you create a new folder, have a ReadMe markdown for it to give a description 
+
+Action Items:
+ each member needs to create a folder under Data Analysis for their own exploratory analysis
+ Prepare questions ahead of time for Decker and give it to Lucas. Ben’s expertise is about narratives, disinformation, etc. Look up some reporting that he has done. He also works for NYTs, so that might be helpful (“Tracking small towns across America on Antifa”). BY MONDAY.
+ Come up with ad/tech questions for Emanuele (What are companies currently doing about brand safety? How is keyword blocking being used?) BY TUESDAY. 
+ Schedule a meeting to review the charter with the rest of the team tomorrow  let people know to comment on charter (as opposed to editing things directly)  
+ Have a code walk-through for our team once we commit our code to GitHub 
+ Set up time to go over the readings 
+ Explore GitHub Projects (this can be integrated with the Issues on the Repo) 
+ Daily 15 minute check-in with Data Scientists 
+
