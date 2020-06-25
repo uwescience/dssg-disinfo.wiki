@@ -26,7 +26,7 @@ Import langdetect
 
 Semantic embeddings 
 
-6/23/1989
+# June 23, 2020
 
 Topic Models
 
