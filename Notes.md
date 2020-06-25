@@ -1,6 +1,6 @@
 # June 24, 2020
 
-##Action Items:
+#Action Items:
 1. each member needs to create a folder under Data Analysis for their own exploratory analysis
 2. Prepare questions ahead of time for Decker and give it to Lucas. Ben’s expertise is about narratives, disinformation, etc. Look up some reporting that he has done. He also works for NYTs, so that might be helpful (“Tracking small towns across America on Antifa”). BY MONDAY.
 3. Come up with ad/tech questions for Emanuele (What are companies currently doing about brand safety? How is keyword blocking being used?) BY TUESDAY. 
