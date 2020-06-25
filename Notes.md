@@ -1,3 +1,12 @@
+| Fellow      | Facilitates/Takes Notes |
+| ----------- | ----------------------- |
+| Kseniya      |    Y    |
+| Maya   |         |
+| Richa   |         |
+| Hope   |         |
+
+
+
 # June 24, 2020
 
 #Action Items:#
