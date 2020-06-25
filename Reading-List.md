@@ -14,6 +14,8 @@ https://docs.google.com/document/d/1FlmsfYq-KR_WVNMcbauiYHEYOKEPkQgRqE2QtP2M34Y/
 
 Richa: This reading talks about the process that GDI follows for detecting disinformation topics/ articles on coronavirus. It describes the classification model that they developed, its accuracy, shortcomings. It also contains a few visualisations of words that are strongly connected with disinformation and legitimate articles.
 
+* LIME Paper 
+https://arxiv.org/pdf/1602.04938.pdf
 
 ### Other readings:
 * Intro to GDI and the ideas that launched our work (some of this has changed but the core ideas are the same): https://disinformationindex.org/wp-content/uploads/2019/05/GDI_Report_Screen_AW2.pdf
