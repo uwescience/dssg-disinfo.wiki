@@ -33,4 +33,11 @@ https://arxiv.org/pdf/2003.07684.pdf
 * Lifecycle of media manipulation: https://datajournalism.com/read/handbook/verification-3/investigating-disinformation-and-media-manipulation/the-lifecycle-of-media-manipulation
 * Understanding the proliferation of disinformation as an active, sociotechnical process as opposed to the “silver bullet” theory that dominated early research on propaganda: https://georgetownlawtechreview.org/wp-content/uploads/2018/07/2.2-Marwick-pp-474-512.pdf
 * Text classification with few examples: https://arxiv.org/pdf/2005.08469.pdf
+
+Richa: This reading essentially talks about how labelled data can used to make classifications model better. They start by saying that many algorithms perform well when there is a lot of data however, the challenge comes when we do not have a lot of data to begin with.
+
+They have used an algorithm which is called a Category Builder Classifier. What this CBC does is it will extract extra information/ commonalities from texts which have same labels.
+
+I did not understand 100% of the paper and I will be going back to it again. The CBC model mentioned in this paper is also a part of another paper and I will be reading that as well to make sure I understand the concept completely.
+
 * Exploiting class labels for text classification: https://arxiv.org/pdf/2006.02104.pdf
