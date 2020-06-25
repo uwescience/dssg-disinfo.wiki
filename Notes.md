@@ -5,6 +5,11 @@
 | Richa   |         |
 | Hope   |         |
 
+# June 25, 2020
+
+**Agenda**
+1. How should we hand-off the project to GDI?
+2. Ask them to look at the charter and give comments. 
 
 
 # June 24, 2020
