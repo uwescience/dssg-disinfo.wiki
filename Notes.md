@@ -1,14 +1,14 @@
 # June 24, 2020
 
 Action Items:
- each member needs to create a folder under Data Analysis for their own exploratory analysis
- Prepare questions ahead of time for Decker and give it to Lucas. Ben’s expertise is about narratives, disinformation, etc. Look up some reporting that he has done. He also works for NYTs, so that might be helpful (“Tracking small towns across America on Antifa”). BY MONDAY.
- Come up with ad/tech questions for Emanuele (What are companies currently doing about brand safety? How is keyword blocking being used?) BY TUESDAY. 
- Schedule a meeting to review the charter with the rest of the team tomorrow  let people know to comment on charter (as opposed to editing things directly)  
- Have a code walk-through for our team once we commit our code to GitHub 
- Set up time to go over the readings 
- Explore GitHub Projects (this can be integrated with the Issues on the Repo) 
- Daily 15 minute check-in with Data Scientists 
+1. each member needs to create a folder under Data Analysis for their own exploratory analysis
+2. Prepare questions ahead of time for Decker and give it to Lucas. Ben’s expertise is about narratives, disinformation, etc. Look up some reporting that he has done. He also works for NYTs, so that might be helpful (“Tracking small towns across America on Antifa”). BY MONDAY.
+3. Come up with ad/tech questions for Emanuele (What are companies currently doing about brand safety? How is keyword blocking being used?) BY TUESDAY. 
+4. Schedule a meeting to review the charter with the rest of the team tomorrow  let people know to comment on charter (as opposed to editing things directly)  
+5. Have a code walk-through for our team once we commit our code to GitHub 
+6. Set up time to go over the readings 
+7. Explore GitHub Projects (this can be integrated with the Issues on the Repo) 
+8. Daily 15 minute check-in with Data Scientists 
 
 Richa:
 	GDI reading 
