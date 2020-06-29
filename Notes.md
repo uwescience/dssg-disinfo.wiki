@@ -1,9 +1,49 @@
 | Fellow      | Facilitates/Takes Notes |
 | ----------- | ----------------------- |
-| Kseniya      |    Y    |
+| Kseniya      |        |
 | Maya   |         |
 | Richa   |         |
 | Hope   |         |
+
+
+# June 26, 2020
+June 26, 2020
+
+Reproducibility Lecture with Valentina 
+1.	What license do we have? How to look this up on GIT? 
+2.	Should we a folder template? 
+3.	DVC service for version control for machine learning? This keeps track of analysis and derivatives. Consider this. 
+4.	Should we have Colab? The more I hear about it the more I like it. 
+5.	Combining notebooks. Mybinder.org
+6.	Did people understand virtual environment compiling? 
+a.	Conda env list  shows what we have in terms of virtual envrs. 
+b.	Source activate/source deactivate or conda activate/conda deactivate 
+c.	Conda list 
+i.	You can install things inside the environment 
+7.	Pip freeze gives a list of all packages
+8.	Requirements.docs.txt  we should have this where we keep all of the packages used 
+9.	Docker File – consider this?
+
+Vaughn
+We should avoid pushing notebook, so (.gitignore) should include .csv
+We should also create our own private branch, get someone to review it before you push it 
+
+Use SecretGist  use this for jupyter notebook
+
+QUESTIONS 
+
+Brett – who is the coolest artist you interviewed? 
+
+
+Question for Emanuele
+
+1.	How exactly do advertisers, ad tech companies and platforms fund disinformation? 
+2.	What incentive is there for brands/ad tech/platforms and agencies to trade-off profit vs. defunding disinformation? 
+3.	How exactly do advertisers, ad tech companies and platforms fund disinformation? 
+a.	What are the other players involved?
+b.	What incentive is there for brands/ad tech/platforms and agencies to trade-off profit vs. defunding disinformation? 
+i.	And do these incentives differ across players?
+
 
 # June 25, 2020
 
