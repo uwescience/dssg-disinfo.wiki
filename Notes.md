@@ -11,16 +11,11 @@ June 26, 2020
 
 Reproducibility Lecture with Valentina 
 1.	What license do we have? How to look this up on GIT? 
-2.	Should we a folder template? 
+2.	Should we use a folder template? 
 3.	DVC service for version control for machine learning? This keeps track of analysis and derivatives. Consider this. 
-4.	Should we have Colab? The more I hear about it the more I like it. 
+4.	Should we have Colab?
 5.	Combining notebooks. Mybinder.org
 6.	Did people understand virtual environment compiling? 
-a.	Conda env list  shows what we have in terms of virtual envrs. 
-b.	Source activate/source deactivate or conda activate/conda deactivate 
-c.	Conda list 
-i.	You can install things inside the environment 
-7.	Pip freeze gives a list of all packages
 8.	Requirements.docs.txt  we should have this where we keep all of the packages used 
 9.	Docker File – consider this?
 
@@ -29,7 +24,6 @@ We should avoid pushing notebook, so (.gitignore) should include .csv
 We should also create our own private branch, get someone to review it before you push it 
 
 Use SecretGist  use this for jupyter notebook
-
 
 Question for Emanuele
 
