@@ -30,10 +30,6 @@ We should also create our own private branch, get someone to review it before yo
 
 Use SecretGist  use this for jupyter notebook
 
-QUESTIONS 
-
-Brett – who is the coolest artist you interviewed? 
-
 
 Question for Emanuele
 
