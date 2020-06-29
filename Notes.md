@@ -7,7 +7,7 @@
 
 
 # June 26, 2020
-June 26, 2020
+
 
 Reproducibility Lecture with Valentina 
 1.	What license do we have? How to look this up on GIT? 
