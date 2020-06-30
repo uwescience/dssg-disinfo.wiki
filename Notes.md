@@ -1,7 +1,7 @@
 | Fellow      | Facilitates/Takes Notes |
 | ----------- | ----------------------- |
 | Kseniya      |        |
-| Maya   |         |
+| Maya   |   X      |
 | Richa   |         |
 | Hope   |         |
 
