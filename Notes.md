@@ -5,6 +5,38 @@
 | Richa   |         |
 | Hope   |         |
 
+# June 30, 2020 Spotlight Meeting Questions
+
+Bryna 
+
+Ask for a label between manually and automatically scraped articles – might test model separately. 
+Ask Ben Decker for a label for whether something was scraped/
+
+ is the distribution bimodal? 
+ how often did they read a bunch of articles /review them/and how many are bad? 
+ do you ever un-label domains? Do you re-evaluate them? 
+ 86 out of what? What is the percentage? 
+
+
+Q: the frequency of key words comparing positive versus negative sites demonstrated that some key words show up on both sites. so do you envision your sentiment analysis looking at a longer text like sentences, clauses, paragraphs, etc.?
+ Naïve Baes model 
+
+Q: I’m curious if the article database / metadata includes tracking of hyperlinks (both to and from the article in question)
+Are there links inside of the articles? Look into this. There has been a web-link pattern research we might 
+
+Q: I’m curious to see how these results may differ if you just use article titles from the homepage of each of these websites. Not sure if this is too simplistic but I definitely recognize when a title seems “click baity” and could translated to your AN. But if you do some type of analysis based off of this it could confirm the overall DI rating you have for that website Also curious if article duplication has any correlation with being a  “bad” article? (Aka are bad articles more likely to be “bad”)  What are you doing with these duplicates?
+A: Titles should be treated as its own feature in the model 
+
+Q: Timing Metadata
+A: Working on it 
+
+Q: Are duplicated correlated with dataset? Look into duplicates more closely 
+
+Q: How do you measure distance in space from articles that are kind of identical? 
+
+Q: Do we know if the whales in the dataset (Infowars, Epoch Times) use the same narratives/words as smaller websites?—Timing data can also influence the word choice? 
+
+This model is going to be used as software to help identify articles. Ask Emmanuelle about what advertisers are looking for? Article level data? Domain level data? How different data can get plugged into different places? 
 
 # June 26, 2020
 
