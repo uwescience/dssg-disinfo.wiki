@@ -26,6 +26,7 @@ No matter how creative or brilliant the ad, placement is the only way it’s goi
 There’s a new media buying kid on the block: programmatic advertising. It is automated, complex and computerized. It is defined as the automated buying and selling of online advertising space. The market for digital advertising space is run by ad exchanges, who operate computerized auctions that bring together both parties of the transaction:
 * Advertisers, who want to buy ad space on the internet.
 * Publishers, the website owners with digital space to sell.
+
 Programmatic advertising takes the entire process to a new level. It uses algorithmic software that handles the sale and placement of digital ad impressions via ad exchange platforms – in a fraction of a second. Programmatic also incorporates traffic data and online targeting methods to serve impressions more accurately, efficiently and at scale, which means better ROI for advertisers and publishers alike.
 How does programmatic ad buying work?
 Here’s the programmatic buying flow in a nutshell:
