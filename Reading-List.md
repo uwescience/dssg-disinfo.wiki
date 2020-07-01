@@ -39,7 +39,7 @@ Here’s the programmatic buying flow in a nutshell:
 Despite the many steps involved, this entire process happens in an instant. What’s more, the competing bids are calculated by algorithms and a host of analytics to automatically determine the most cost-effective bid.
 For example, if the user who clicked on the website is a strong potential customer for your ad, based on their historical surfing data and online profile, the bid served for your impression will be higher.
 Players
-Publishers (web-owners with space) use Supply-Side Platforms (SSP) which are computerized to engage in the transaction. 
+Publishers (web-owners with space) use ___Supply-Side Platforms (SSP)___ which are computerized to engage in the transaction. 
 Advertisers, who are buyers, use similar ___Demand-Side-Platforms (DSP)___. A DSP enables advertisers to purchase ad impressions on publisher websites, made available via ad exchanges and networks as well as target different audiences, locations, etc. 
 There are two types, at least, of programmatic advertising: 
 * Real time bidding (RTB) - While static auctions for online ad space involve the purchase of thousands of impressions upfront, RTB enables bidding for individual ad impressions, which makes it much more focused than bulk ad buying.
