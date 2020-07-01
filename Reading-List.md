@@ -29,12 +29,12 @@ There’s a new media buying kid on the block: programmatic advertising. It is a
 Programmatic advertising takes the entire process to a new level. It uses algorithmic software that handles the sale and placement of digital ad impressions via ad exchange platforms – in a fraction of a second. Programmatic also incorporates traffic data and online targeting methods to serve impressions more accurately, efficiently and at scale, which means better ROI for advertisers and publishers alike.
 How does programmatic ad buying work?
 Here’s the programmatic buying flow in a nutshell:
-•	A person clicks on a website
-•	The website owner puts the ad impression up for auction (SSP)
-•	Advertisers offer bids for the impression (DSP)
-•	The highest bidder wins the ad impression
-•	The ad is served on the website to the user
-•	The user (hopefully!) clicks on the ad and converts
+*A person clicks on a website
+*The website owner puts the ad impression up for auction (SSP)
+*Advertisers offer bids for the impression (DSP)
+*The highest bidder wins the ad impression
+*The ad is served on the website to the user
+*The user (hopefully!) clicks on the ad and converts
 Despite the many steps involved, this entire process happens in an instant. What’s more, the competing bids are calculated by algorithms and a host of analytics to automatically determine the most cost-effective bid.
 For example, if the user who clicked on the website is a strong potential customer for your ad, based on their historical surfing data and online profile, the bid served for your impression will be higher.
 Players
