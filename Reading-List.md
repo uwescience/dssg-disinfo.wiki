@@ -20,7 +20,46 @@ https://arxiv.org/pdf/1602.04938.pdf
 ### Other readings:
 * Intro to GDI and the ideas that launched our work (some of this has changed but the core ideas are the same): https://disinformationindex.org/wp-content/uploads/2019/05/GDI_Report_Screen_AW2.pdf
 * Short intro to programmatic ad buying: https://www.outbrain.com/blog/programmatic-advertising/
-No matter how creative or brilliant the ad, placement is the only way it’s going to be seen by the intended audience. Therefore, buying the best ad space at the best price and targeting it to the right audience, is the whole shakedown, really.
+
+***No matter how creative or brilliant the ad, placement is the only way it’s going to be seen by the intended audience. Therefore, buying the best ad space at the best price and targeting it to the right audience, is the whole shakedown, really.
+
+There’s a new media buying kid on the block: programmatic advertising. It is automated, complex and computerized. It is defined as the automated buying and selling of online advertising space. The market for digital advertising space is run by ad exchanges, who operate computerized auctions that bring together both parties of the transaction:
+•	Advertisers, who want to buy ad space on the internet.
+•	Publishers, the website owners with digital space to sell.
+Programmatic advertising takes the entire process to a new level. It uses algorithmic software that handles the sale and placement of digital ad impressions via ad exchange platforms – in a fraction of a second. Programmatic also incorporates traffic data and online targeting methods to serve impressions more accurately, efficiently and at scale, which means better ROI for advertisers and publishers alike.
+How does programmatic ad buying work?
+Here’s the programmatic buying flow in a nutshell:
+•	A person clicks on a website
+•	The website owner puts the ad impression up for auction (SSP)
+•	Advertisers offer bids for the impression (DSP)
+•	The highest bidder wins the ad impression
+•	The ad is served on the website to the user
+•	The user (hopefully!) clicks on the ad and converts
+Despite the many steps involved, this entire process happens in an instant. What’s more, the competing bids are calculated by algorithms and a host of analytics to automatically determine the most cost-effective bid.
+For example, if the user who clicked on the website is a strong potential customer for your ad, based on their historical surfing data and online profile, the bid served for your impression will be higher.
+Players
+Publishers (web-owners with space) use Supply-Side Platforms (SSP) which are computerized to engage in the transaction. 
+Advertisers, who are buyers, use similar Demand-Side-Platforms (DSP). A DSP enables advertisers to purchase ad impressions on publisher websites, made available via ad exchanges and networks as well as target different audiences, locations, etc. 
+There are two types, at least, of programmatic advertising: 
+Real time bidding (RTB) - While static auctions for online ad space involve the purchase of thousands of impressions upfront, RTB enables bidding for individual ad impressions, which makes it much more focused than bulk ad buying.
+
+Programmatic Direct - When an advertiser buys guaranteed ad impressions on specific websites or from selected publishers. With programmatic direct buying, advertisers can be assured ad space on specific publisher sites, however there is less capability to finetune audience targeting.
+
+Many programmatic buyers use both RTB and programmatic direct to ensure the best digital ad placement mix.
+
+Benefits of programmatic advertising: 
+1. reach (multiple ad exchanges/networks, more space on thousands of websites at once, advertisers can advertise at scale at affordable prices and with no extra work)
+2. transparency (gives advertisers and publishers real-time access to data about ad placements and activity, which helps to maximize transparency????)
+3. targeting beyond CTR (so going beyond click-through rate and increasing conversion rates by being able to target audiences better)
+4. Data insights and reporting in real-time (Programmatic exchanges provide access to real-time data and advanced reporting about ad placements and performance, so advertisers and publishers can optimize campaigns quickly and accurately at scale.)
+5. Relevancy (Programmatic ad buying gives advertisers access to a massive ad inventory across multiple ad exchanges and networks with a click of the mouse, including premium inventory and private marketplaces with high-quality traffic. With programmatic, advertisers can make sure to maximize the relevancy of their ads for specific targeted audiences and improve ROAS)
+
+In the US, nearly 88% of display ads in 2021 are forecast to be bought programmatically.
+
+Ad Network Examples: Outbrain, Google Display, Video 360***
+
+
+
 
 * Managing bias in algorithms that regulate online content: https://link.springer.com/chapter/10.1007/978-3-319-67256-4_32
 
