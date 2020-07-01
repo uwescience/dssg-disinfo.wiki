@@ -21,7 +21,7 @@ https://arxiv.org/pdf/1602.04938.pdf
 * Intro to GDI and the ideas that launched our work (some of this has changed but the core ideas are the same): https://disinformationindex.org/wp-content/uploads/2019/05/GDI_Report_Screen_AW2.pdf
 * Short intro to programmatic ad buying: https://www.outbrain.com/blog/programmatic-advertising/
 
-***No matter how creative or brilliant the ad, placement is the only way it’s going to be seen by the intended audience. Therefore, buying the best ad space at the best price and targeting it to the right audience, is the whole shakedown, really.
+No matter how creative or brilliant the ad, placement is the only way it’s going to be seen by the intended audience. Therefore, buying the best ad space at the best price and targeting it to the right audience, is the whole shakedown, really.
 
 There’s a new media buying kid on the block: programmatic advertising. It is automated, complex and computerized. It is defined as the automated buying and selling of online advertising space. The market for digital advertising space is run by ad exchanges, who operate computerized auctions that bring together both parties of the transaction:
 •	Advertisers, who want to buy ad space on the internet.
@@ -56,7 +56,7 @@ Benefits of programmatic advertising:
 
 In the US, nearly 88% of display ads in 2021 are forecast to be bought programmatically.
 
-Ad Network Examples: Outbrain, Google Display, Video 360***
+Ad Network Examples: Outbrain, Google Display, Video 360
 
 
 
