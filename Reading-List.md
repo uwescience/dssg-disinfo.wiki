@@ -34,7 +34,8 @@ Here’s the programmatic buying flow in a nutshell:
 * Advertisers offer bids for the impression (DSP)
 * The highest bidder wins the ad impression
 * The ad is served on the website to the user
-* The user (hopefully!) clicks on the ad and converts
+* The user (hopefully!) clicks on the ad and converts. 
+
 Despite the many steps involved, this entire process happens in an instant. What’s more, the competing bids are calculated by algorithms and a host of analytics to automatically determine the most cost-effective bid.
 For example, if the user who clicked on the website is a strong potential customer for your ad, based on their historical surfing data and online profile, the bid served for your impression will be higher.
 Players
