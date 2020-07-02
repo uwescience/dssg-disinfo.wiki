@@ -69,6 +69,19 @@ Richa: This paper talks about how our bias can seep into the algorithm which cla
 
 * Brief history of dominant frameworks for thinking about regulating online content: https://misinforeview.hks.harvard.edu/article/content-governance-in-an-age-of-disinformation/
 
+The main ethos made possible by the internet is that virtually anyone, if they have something compelling to say, can gather a mass audience through a snowballing effect. It has also created new monetary, political and reputational opportunities, supercharged by advertising, around optimizing the placement and spread of content for fun and profit. Lawmakers and advocates have called for platform accountability as we start to see to what ends these new tools can be used. 
+
+Currently, platforms are largely help accountable to the extent of limitations established by a framework introduced in 1996 by ___Section 230, or Communications Decency Act (late 1990s)___. It insulates platforms from liability relating to most user content and behavior, unless it’s a criminal act. So, disinformation is not legal grounds for accountability. This framework was developed to reflect priorities from the so-called ___Rights Era___, namely protecting the nascent internet discourse from corporate or governmental coercion. 
+
+However, since then the public opinion of platforms’ accountability has shifted dramatically. What followed is the ___Public Health Era___, where speech protection interests of the Right Era compete in public discourse against concerns relating to concrete and measurable aggregate harms to individuals and institutions, especially corrosive social and political effect of disinformation. This shift in attitudes is in conflict with Section 230 (CDA 230), which in this new light seems outdated and even dangerous. Repealing the act, however, would not be advisable as it still affords protections against restricting free speech. 
+
+The third, most recent era, one of ___Process___, seeks to develop mechanisms for achieving workable compromises among rights, public health and any number of emerging considerations. These mechanisms will need to break from the opaque and inwards-looking content governance models of today. 
+
+Search engines, optimized for user engagement by algorithms, erased the visible distinction between forms of content, mashing together user generated content with professionally published content, thereby flattening the whole landscape and making it more difficult to differentiate the two (you had to before look for user generated content in special places). Platform Indexing brought everything on the same footing. 
+
+One solution under discussion is creating a fiduciary relationship between platform and user where the former takes on the duty to protect and uphold the interests of the user. This would set standards for content governance in terms of the specific dynamics of interest and power in relationships between platforms as content curators and user and content consumers.  This would also force platforms to grapple with defining harms from disinformation. 
+
+
 ### Advanced readings:
 
 * Disinformation domain discovery:
