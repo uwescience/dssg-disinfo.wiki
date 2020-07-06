@@ -15,6 +15,12 @@ Action items:
 * Github Repo – platform going to use
 * Who target user? 
 
+1.	Cleaning process/ scraping process/
+*a.	Microblogs not just articles
+b.	What is the unit of analysis? Is it: sentences? Paragraphs?
+c.	Maggie: no robust solution
+d.	Manual article cleaning of article text
+e.	Looking across domains
 
 # June 30, 2020 Spotlight Meeting Questions
 
