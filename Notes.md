@@ -23,6 +23,8 @@ c.	Maggie: no robust solution
 d.	Manual article cleaning of article text
 e.	Looking across domains
 
+
+
 # June 30, 2020 Spotlight Meeting Questions
 
 Bryna 
