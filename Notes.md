@@ -10,10 +10,10 @@
 
 Action items:
 * Dirty data discussion/ duplicates 
-o	Need to assess the negative data too, might be dirty in a different way 
-o	Manually vs. automatically labeled – can this be a column in the data?
-o	Github Repo – platform going to use
-o	Who target user? 
+* Need to assess the negative data too, might be dirty in a different way 
+* Manually vs. automatically labeled – can this be a column in the data?
+* Github Repo – platform going to use
+* Who target user? 
 
 
 # June 30, 2020 Spotlight Meeting Questions
