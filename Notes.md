@@ -1,9 +1,9 @@
 | Fellow      | Facilitates/Takes Notes |
 | ----------- | ----------------------- |
 | Kseniya      |        |
-| Maya   |   X      |
+| Maya   |          |
 | Richa   |         |
-| Hope   |         |
+| Hope   |   X     |
 
 
 # July 2, 2020 Meeting Notes
