@@ -16,7 +16,8 @@ Action items:
 * Who target user? 
 
 1.	Cleaning process/ scraping process/
-*a.	Microblogs not just articles
+
+a.	Microblogs not just articles
 b.	What is the unit of analysis? Is it: sentences? Paragraphs?
 c.	Maggie: no robust solution
 d.	Manual article cleaning of article text
