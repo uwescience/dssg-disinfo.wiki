@@ -9,8 +9,8 @@
 # July 2, 2020 Meeting Notes
 
 Action items:
-o	Dirty data discussion/ duplicates
--	Need to assess the negative data too, might be dirty in a different way
+o	Dirty data discussion/ duplicates 
+-	Need to assess the negative data too, might be dirty in a different way 
 o	Manually vs. automatically labeled – can this be a column in the data?
 o	Github Repo – platform going to use
 o	Who target user? 
