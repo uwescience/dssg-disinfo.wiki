@@ -1,7 +1,6 @@
 # How to setup conda
 
 
-################################################################################
 ## Getting Started
 
 Conda is already installed on this machine (tapas). To use conda with your
@@ -32,7 +31,6 @@ echo "conda activate dssg" >> ~/.bashrc
 ```
 
 
-################################################################################
 ## Exposing a Conda environment to Jupyterhub
 
 If you have made a local conda environment such as the dssg environment above,
