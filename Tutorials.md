@@ -14,8 +14,8 @@
 
 These tutorials are all about the work machine `tapas.nben.net` that is setup as a jupyterhub/compute environment.
 
-* [Connecting to tapas via SSH](tapas/HOWTO-ssh-into-tapas.md)
-* [Setting up Conda](tapas/HOWTO-Setup-Conda.md)
-* [Configuring Github Access](tapas/HOWTO-Setup-Github.md)
+* [Connecting to tapas via SSH](./tapas/HOWTO-ssh-into-tapas.md)
+* [Setting up Conda](./tapas/HOWTO-Setup-Conda.md)
+* [Configuring Github Access](./tapas/HOWTO-Setup-Github.md)
 
 
