@@ -17,5 +17,6 @@ These tutorials are all about the work machine `tapas.nben.net` that is setup as
 * [[Connecting to tapas via SSH|HOWTO-ssh-into-tapas]]
 * [[Setting up Conda|HOWTO-Setup-Conda]]
 * [[Configuring Github Access|HOWTO-Setup-Github]]
+* [[Notes from Noah's notebook and github demo|Github-and-Notebooks]]
 
 
