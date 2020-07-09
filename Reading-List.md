@@ -99,3 +99,15 @@ They have used an algorithm which is called a Category Builder Classifier. What 
 I did not understand 100% of the paper and I will be going back to it again. The CBC model mentioned in this paper is also a part of another paper and I will be reading that as well to make sure I understand the concept completely.
 
 * Exploiting class labels for text classification: https://arxiv.org/pdf/2006.02104.pdf
+
+
+### Self-Readings
+
+#### Facebook Artificial Intellgience. 
+“Using AI to Detect COVID-19 Misinformation and Exploitative Content.” Facebook Artificial Intelligence, May 12, 2020. https://ai.facebook.com/blog/using-ai-to-detect-covid-19-misinformation-and-exploitative-content/
+
+This link talks about the method Fb uses detect fake images. It mentions SimSearchNet, a CNN algo developed by Fb for detecting similarity and differences between images.
+
+#### Kompella, Kashyap. “Can Machine Learning Help Fight Fake News?” EContent, September 1, 2017. http://link.galegroup.com/apps/doc/A506604899/AONE?sid=lms.
+
+It is a small article mentioning ML can be used alongside human intervention because the context keeps evolving for fake news.
