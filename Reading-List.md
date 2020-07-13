@@ -101,7 +101,7 @@ I did not understand 100% of the paper and I will be going back to it again. The
 * Exploiting class labels for text classification: https://arxiv.org/pdf/2006.02104.pdf
 
 
-### Self-Readings
+### Other Readings
 
 #### Facebook Artificial Intellgience. 
 “Using AI to Detect COVID-19 Misinformation and Exploitative Content.” Facebook Artificial Intelligence, May 12, 2020. https://ai.facebook.com/blog/using-ai-to-detect-covid-19-misinformation-and-exploitative-content/
@@ -111,3 +111,7 @@ This link talks about the method Fb uses detect fake images. It mentions SimSear
 #### Kompella, Kashyap. “Can Machine Learning Help Fight Fake News?” EContent, September 1, 2017. http://link.galegroup.com/apps/doc/A506604899/AONE?sid=lms.
 
 It is a small article mentioning ML can be used alongside human intervention because the context keeps evolving for fake news.
+
+### https://www.sciencedirect.com/science/article/pii/S0957417420300257
+Towards automatically filtering fake news in Portuguese
+This compares different model performance to identify fake news
