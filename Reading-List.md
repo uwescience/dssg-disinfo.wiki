@@ -112,6 +112,7 @@ This link talks about the method Fb uses detect fake images. It mentions SimSear
 
 It is a small article mentioning ML can be used alongside human intervention because the context keeps evolving for fake news.
 
-### https://www.sciencedirect.com/science/article/pii/S0957417420300257
-Towards automatically filtering fake news in Portuguese
-This compares different model performance to identify fake news
+### Towards automatically filtering fake news in Portuguese
+https://www.sciencedirect.com/science/article/pii/S0957417420300257
+
+* This compares different model performance to identify fake news
