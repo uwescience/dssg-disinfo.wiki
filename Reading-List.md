@@ -116,3 +116,8 @@ It is a small article mentioning ML can be used alongside human intervention bec
 https://www.sciencedirect.com/science/article/pii/S0957417420300257
 
 * This compares different model performance to identify fake news
+
+### Disinformation Detection: A review of linguistic feature selection and classification models in news veracity assessments
+https://arxiv.org/pdf/1910.12073.pdf
+
+This has multiple other datasets which can be used for disinformation detection. Summary of what features to use. Two models covered- Naive Bayes and SVM.
