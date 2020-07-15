@@ -121,3 +121,8 @@ https://www.sciencedirect.com/science/article/pii/S0957417420300257
 https://arxiv.org/pdf/1910.12073.pdf
 
 This has multiple other datasets which can be used for disinformation detection. Summary of what features to use. Two models covered- Naive Bayes and SVM.
+
+### Fake news, rumor, information pollution in social media and web: A contemporary survey of state-of-the-arts, challenges and opportunities
+https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S0957417419307043
+
+This paper has links to multiple datasets researchers have used for fake news detection. Also, feature engineering done by different researchers. Also, about different NN techniques.
