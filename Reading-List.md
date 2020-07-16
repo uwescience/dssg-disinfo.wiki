@@ -130,3 +130,5 @@ This paper has links to multiple datasets researchers have used for fake news de
 
 ### Detecting click-bait headlines ###
 https://degravek.github.io/project-pages/project1/2017/04/28/New-Notebook/
+
+https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S1877050918318210 - This paper is about developing a Logistic Regression model using WEKA classifier which classifies click-bait headlines.
