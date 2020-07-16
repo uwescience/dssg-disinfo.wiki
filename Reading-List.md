@@ -126,3 +126,7 @@ This has multiple other datasets which can be used for disinformation detection.
 https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S0957417419307043
 
 This paper has links to multiple datasets researchers have used for fake news detection. Also, feature engineering done by different researchers. Also, about different NN techniques.
+
+
+### Detecting click-bait headlines ###
+https://degravek.github.io/project-pages/project1/2017/04/28/New-Notebook/
