@@ -132,3 +132,5 @@ This paper has links to multiple datasets researchers have used for fake news de
 https://degravek.github.io/project-pages/project1/2017/04/28/New-Notebook/
 
 https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S1877050918318210 - This paper is about developing a Logistic Regression model using WEKA classifier which classifies click-bait headlines.
+
+Richa's suggestion for Reading: [Fake News Detection using Bi-directional LSTM-Recurrent Neural Network.](https://www.sciencedirect.com/science/article/pii/S1877050920300806) 
