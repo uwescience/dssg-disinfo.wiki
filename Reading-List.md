@@ -139,5 +139,4 @@ Maya's suggestion for journal club #2: [Fake News Early Detection: A Theory-driv
 (https://dl.acm.org/doi/pdf/10.1145/3377478)
 
 Hope's article suggestion: Measuring and Mitigating Unintended Bias in Text Classification
-Lucas
 https://arxiv.org/pdf/2005.13466.pdf
