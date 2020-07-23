@@ -140,3 +140,12 @@ Maya's suggestion for journal club #2: [Fake News Early Detection: A Theory-driv
 
 Hope's article suggestion: Measuring and Mitigating Unintended Bias in Text Classification
 https://arxiv.org/pdf/2005.13466.pdf
+
+Kseniya's suggestion:
+* Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking
+https://pdfs.semanticscholar.org/91d1/ba781f80253597e91c0c4ae8acd8a6e06669.pdf?_ga=2.38106404.683966833.1595520594-1681988685.1595520594
+https://homes.cs.washington.edu/~hrashkin/factcheck.html
+
+* Improving Generalizability of Fake News Detection Methods using Propensity Score Matching
+https://arxiv.org/abs/2002.00838
+
