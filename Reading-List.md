@@ -133,15 +133,18 @@ https://degravek.github.io/project-pages/project1/2017/04/28/New-Notebook/
 
 https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S1877050918318210 - This paper is about developing a Logistic Regression model using WEKA classifier which classifies click-bait headlines.
 
-Richa's suggestion for Reading: [Fake News Detection using Bi-directional LSTM-Recurrent Neural Network.](https://www.sciencedirect.com/science/article/pii/S1877050920300806) 
 
-Maya's suggestion for journal club #2: [Fake News Early Detection: A Theory-driven Model]
+### Reading group articles for July 24, 2020
+
+1. Richa's suggestion for Reading: [Fake News Detection using Bi-directional LSTM-Recurrent Neural Network.](https://www.sciencedirect.com/science/article/pii/S1877050920300806) 
+
+2. Maya's suggestion for journal club #2: [Fake News Early Detection: A Theory-driven Model]
 (https://dl.acm.org/doi/pdf/10.1145/3377478)
 
-Hope's article suggestion: Measuring and Mitigating Unintended Bias in Text Classification
+3. Hope's article suggestion: Measuring and Mitigating Unintended Bias in Text Classification
 https://arxiv.org/pdf/2005.13466.pdf
 
-Kseniya's suggestion:
+4. Kseniya's suggestion:
 * Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking
 https://pdfs.semanticscholar.org/91d1/ba781f80253597e91c0c4ae8acd8a6e06669.pdf?_ga=2.38106404.683966833.1595520594-1681988685.1595520594
 https://homes.cs.washington.edu/~hrashkin/factcheck.html
