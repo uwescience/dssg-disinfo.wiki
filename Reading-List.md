@@ -142,7 +142,7 @@ https://www-sciencedirect-com.ezproxy.cul.columbia.edu/science/article/pii/S1877
 (https://dl.acm.org/doi/pdf/10.1145/3377478)
 
 3. Hope's article suggestion: Measuring and Mitigating Unintended Bias in Text Classification
-https://arxiv.org/pdf/2005.13466.pdf
+https://storage.googleapis.com/pub-tools-public-publication-data/pdf/ab50a4205513d19233233dbdbb4d1035d7c8c6c2.pdf
 
 4. Kseniya's suggestion:
 * Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking
