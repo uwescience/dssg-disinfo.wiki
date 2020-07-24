@@ -149,3 +149,8 @@ https://homes.cs.washington.edu/~hrashkin/factcheck.html
 * Improving Generalizability of Fake News Detection Methods using Propensity Score Matching
 https://arxiv.org/abs/2002.00838
 
+
+
+----
+https://public.oed.com/blog/corpus-analysis-of-the-language-of-covid-19/
+This link has time trend of the words used in reference to Coronavirus. This can be used as a reference check.
