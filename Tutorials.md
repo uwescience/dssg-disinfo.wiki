@@ -10,13 +10,4 @@
 * Scikit-learn text tutorial: https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html
 * [Spacy.io](https://spacy.io/usage) ("a fancy package with pretrained models")
 
-#### Tapas (work machine)
-
-These tutorials are all about the work machine `tapas.nben.net` that is setup as a jupyterhub/compute environment.
-
-* [[Connecting to tapas via SSH|HOWTO-ssh-into-tapas]]
-* [[Setting up Conda|HOWTO-Setup-Conda]]
-* [[Configuring Github Access|HOWTO-Setup-Github]]
-* [[Notes from Noah's notebook and github demo|Github-and-Notebooks]]
-
 
